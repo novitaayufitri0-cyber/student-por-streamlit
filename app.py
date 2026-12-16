@@ -28,7 +28,7 @@ TARGET = "G3"
 PASS_MARK = 10          # nilai < 10 dianggap berisiko (skala 0-20)
 SEED = 42
 UCI_ZIP = "https://archive.ics.uci.edu/static/public/320/student+performance.zip"
-LOCAL_CSV = "data/student-por.csv"
+LOCAL_CSV = "student-por.csv"
 
 
 # ==============================================================================
