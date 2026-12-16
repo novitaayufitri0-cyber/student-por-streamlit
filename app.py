@@ -40,7 +40,7 @@ def load_data(file_bytes=None):
     if file_bytes is not None:
         return pd.read_csv(io.BytesIO(file_bytes), sep=None, engine="python")
     if os.path.exists(LOCAL_CSV):
-        return pd.read_csv(LOCAL_CSV, sep=None, engine="python")
+        return pd.read_csv(LOCAL_CSV, sep=";")
     try:
         with urllib.request.urlopen(UCI_ZIP, timeout=30) as r:
             z = zipfile.ZipFile(io.BytesIO(r.read()))
